@@ -258,6 +258,11 @@ export default function CompressPanel() {
             </For>
           </div>
         </div>
+        <div class="actions">
+          <button class="btn" onClick={submit} disabled={busy()}>
+            {busy() ? "提交中…" : "开始压缩"}
+          </button>
+        </div>
       </div>
 
       <aside class="panel-aside">
@@ -277,12 +282,6 @@ export default function CompressPanel() {
           提示：预估压缩率为经验估算，实际以任务结果为准。
         </div>
       </aside>
-
-      <div class="actions">
-        <button class="btn" onClick={submit} disabled={busy()}>
-          {busy() ? "提交中…" : "开始压缩"}
-        </button>
-      </div>
     </div>
   );
 }
